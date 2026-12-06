@@ -37,3 +37,4 @@ Gameplay Pipeline:
 - Code: all by me except the previously mentioned Scratch users. Used Microsoft Copilot for some debugging.
 - SFX: made by me in FL Studio.
 - Music: "Pixel Party" by Vexento - [Available on YouTube](https://www.youtube.com/watch?v=xSaLtRksFlM)
+- Time spent: LIKE 15 HOURS. I think this meets the requirements, right? (lol)
