@@ -11,7 +11,7 @@ Custom Engine: 3D Painter's Algorithm AABB renderer
 
 Render Pipeline: 
 1. Precompute rotation trigonometry
-2. Depth sort boxes using squared distance. Uses a frame-persistent Insertion Sort algorithm
+2. Depth sort boxes using squared distance from camera. Uses a frame-persistent Insertion Sort algorithm for speed and simplicity
 3. Render AABB objects:
     - get box corner coordinates
     - tri-fill between faces:
@@ -32,3 +32,8 @@ Gameplay Pipeline:
         - If colliding with an object, retrieve its list index and object type
     - If the collided box was a goal, checkpoint, hazard, trampoline, or super trampoline, act accordingly (goal -> new level, checkpoint -> establish respawn point, hazard -> respawn, trampolines -> bounce player)
 3. When the goal object is reached, generate a new level with 5 more platforms
+
+## Credits
+- Code: all by me except the previously mentioned Scratch users. Used Microsoft Copilot for some debugging.
+- SFX: made by me in FL Studio.
+- Music: "Pixel Party" by Vexento - [Available on YouTube](https://www.youtube.com/watch?v=xSaLtRksFlM)
